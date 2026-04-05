@@ -1,0 +1,1 @@
+The additional settings in TBTracker-ESP32.

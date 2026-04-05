@@ -29,5 +29,14 @@ In my fork i have also added the SX1280 for 2.4GHz LoRa support.
 If you're using a pre-routed PCB for your balloon project its important to check the correct pin order on your radio module.
 When you're just using wires you can rout it yourself most of the time.
 
+Some radio modules use a TCXO (Temperature Controlled (X)Crystal Oscillator) like the SX1262.
+These have a much cleaner output and a very stable output frequency even with big temperature shifts. But ...there is always a but... they are more expensive.
+
+Below you see an example of some radio modules.
+
+Ra-02 module (SX1278), RFM69 (SX1278) and 2G4M12SX (SX1280, 2.4GHz)
+
+![IMG_20260405_082537338_1](https://github.com/user-attachments/assets/94558752-8c5c-472f-84b4-9e6de68cbb1b)
+
 
 

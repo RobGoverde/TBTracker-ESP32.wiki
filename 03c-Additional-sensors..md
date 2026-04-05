@@ -1,0 +1,1 @@
+Additional sensors like temperature and a voltage monitor.

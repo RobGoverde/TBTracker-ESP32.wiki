@@ -55,5 +55,24 @@ Below you see a strip op basic GP-02 GPS modules:
 
 ![IMG_20260405_084603809_1](https://github.com/user-attachments/assets/13730628-d091-43c8-b924-806dc4e345ea)
 
- 
+### Power
 
+Now that we have the main components listed we still need one very important thing; something to power it all.
+In general there are 2 options: Battery's or Solar.
+
+The easiest one (in my opinion) is battery's. The main downsides to battery's however is weight and limited power. Once the battery's are empty and the flight is over. Where solar can go on theoretically forever.
+You will also need to take the > -50degC temperature into account at the flying altitudes.
+Some battery's like the Energyzer Ultimate Lithium take cold pretty well, but insulation is still recommended.
+
+I did some flights with insulated LiPo packs but they tend to give up at around 10Km height.
+
+For solar there are no temperature problems as far as I know of.
+The downside of solar (with the panels I currently use) is that its cumbersome to work with and even when done the setup is still very fragile.
+It also needs some additional components to work more reliable like a super capacitor and a 3.3V voltage monitor to prevent brownouts.
+
+The current setup is a good compromise between power and weight.
+However, you will either launch in time or brake them at some point...
+
+![IMG_20250727_084510852](https://github.com/user-attachments/assets/c66d92de-c2d7-4166-9c94-d245485d8180)
+
+ 

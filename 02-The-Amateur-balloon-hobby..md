@@ -6,8 +6,8 @@
 
 This hobby combines many technical challenges from hardware setup, programming, RF, testing and in the end launching and monitoring your tracker.
 
-Your goal can be to fly as high as possible, fly for a long time or just to fly at all.
-And this can be achieved relatively cheaply is you want using some party balloons, store bought helium and some cheap hardware.
+Your goal can be to fly as high as possible, fly for a long time literally going around the world or just to fly at all.
+And this can be achieved relatively cheaply if you want using some party balloons, store bought helium and some cheap hardware.
 Or you can go full NASA and launch a bit stratospheric balloon with a big payload and a lot of helium.
 (Minding the local regulations of course.)
 

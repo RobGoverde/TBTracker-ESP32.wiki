@@ -7,4 +7,9 @@ These trackers send their position, height, optional sensor data and even pictur
 
 This data is then uploaded to the [Sondehub](http://amateur.sondehub.org) website where the balloon and its telemetry is viewed on a map. 
 
+This repository is a fork of the [original](http://github.com/RoelKroes/TBTracker-ESP32) tracker where I'm working on a few ideas of my own.
+Be aware that if you download the TBTracker-ESP32 firmware from this repository it might be a bit different from the original.
+
+For information about the changes I made please check Wiki chapter 10.
+
 This Wiki is a work in progress and I hope to add more info soon.

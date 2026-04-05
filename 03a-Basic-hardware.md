@@ -22,7 +22,7 @@ Now that we have a heart and brains we also need a voice for the tracker to spea
 This will come in the form of a radio module.
 
 This module will make it possible to send data over RF (radio frequency's) to the receiving ground stations.
-Common radio modules are build around the Semtec SX chips and modules. And just like the ESP32 these come in a couple of flavors and on different boards.
+Common radio modules are build around the Semtec SX chips. And just like the ESP32 these come in a couple of flavors and on different boards.
 Currently the supported chips are the SX1262,SX1268,SX1278,SX1278,LLCC68 and RF96.
 In my fork i have also added the SX1280 for 2.4GHz LoRa support.
 

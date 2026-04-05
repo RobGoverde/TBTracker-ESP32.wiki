@@ -32,11 +32,28 @@ When you're just using wires you can rout it yourself most of the time.
 Some radio modules use a TCXO (Temperature Controlled (X)Crystal Oscillator) like the SX1262.
 These have a much cleaner output and a very stable output frequency even with big temperature shifts. But ...there is always a but... they are more expensive.
 
+These radio modules will need an antenna of 142mm, more on this in the "wiring" section.
+
 Below you see an example of some radio modules.
 
 Ra-02 module (SX1278), RFM69 (SX1278) and 2G4M12SX (SX1280, 2.4GHz)
 
 ![IMG_20260405_082537338_1](https://github.com/user-attachments/assets/94558752-8c5c-472f-84b4-9e6de68cbb1b)
 
+### GPS Module
 
+Okay, so now the tracker can talk to us. But what is the point of a tracker if we can not track it?
+So we need to know where the tracker is and that's where the GPS module comes in.
+
+And you can already guess, there is more than one option. Luckily these are more straight forward.
+You can go with a basic GSP module like the GP-02 or an extended module that get a fix more easily and have a fix indicator (PPS) LED.
+I personally prefer basic modules for flight and extended modules for ground testing.
+
+These GPS modules will need an antenna to receive the GPS sat signals, more on this in the "wiring" section.
+
+Below you see a strip op basic GP-02 GPS modules:
+
+![IMG_20260405_084603809_1](https://github.com/user-attachments/assets/13730628-d091-43c8-b924-806dc4e345ea)
+
+ 
 

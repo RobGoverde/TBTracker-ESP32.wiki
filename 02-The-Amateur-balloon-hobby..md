@@ -1,6 +1,8 @@
 ### Welcome to the wonderful hobby of amateur balloons!
 
 
+<img width="268" height="393" alt="launch" src="https://github.com/user-attachments/assets/93125930-8504-4989-8b65-3fcc21bc5db4" /> <img width="243" height="393" alt="volg" src="https://github.com/user-attachments/assets/fc3a5bc4-cd77-4ec5-b8a5-d16576c33831" />
+
 
 This hobby combines many technical challenges from hardware setup, programming, RF, testing and in the end launching and monitoring your tracker.
 

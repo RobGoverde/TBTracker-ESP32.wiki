@@ -1,7 +1,7 @@
 ### ESP32
 
 The TBTracker-ESP32 software is ...you wont guess it.. build around the ESP32 chip.
-The ESP32 is the heart of the tracker and comes in many flavors.
+The ESP32 is the heart and brains of the tracker and comes in many flavors.
 It is the main computer that controls the additional hardware, and how the tracker behaves.
 
 We use the the ESP32 not as a single chip but on a board with most the additional hardware added (mind you, not the tracker hardware but the hardware to get the chip to run in the first place) and some/all the chips pins brought out for easy soldering or plugging.
@@ -15,4 +15,19 @@ Below you see 2 ESP32 modules and a single ESP32 chip in the middle:
 If you look closely you can spot the different versions on the chip, ESP32 "S2","S3" and "D0WDQ6" 
 
 ![IMG_20260405_080156899_1](https://github.com/user-attachments/assets/ec8aa3dd-eb58-47af-9ce2-a83f3395eee8)
+
+### Radio Module
+
+Now that we have a heart and brains we also need a voice for the tracker to speak to us.
+This will come in the form of a radio module.
+
+This module will make it possible to send data over RF (radio frequency's) to the receiving ground stations.
+Common radio modules are build around the Semtec SX chips and modules. And just like the ESP32 these come in a couple of flavors and on different boards.
+Currently the supported chips are the SX1262,SX1268,SX1278,SX1278,LLCC68 and RF96.
+In my fork i have also added the SX1280 for 2.4GHz LoRa support.
+
+If you're using a pre-routed PCB for your balloon project its important to check the correct pin order on your radio module.
+When you're just using wires you can rout it yourself most of the time.
+
+
 

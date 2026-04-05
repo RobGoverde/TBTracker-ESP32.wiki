@@ -1,0 +1,1 @@
+Information about the hobby in general.

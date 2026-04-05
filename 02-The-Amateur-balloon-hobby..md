@@ -15,4 +15,5 @@ Most of the time these trackers operate on the 70CM band, either in the ISM (fre
 
 People around the world have set up ground stations to listen for amateur balloon signals and upload the data to the internet so you can track your balloon even when it is out of RF reach for you.
 
-
+Flights usually go up to 10Km's height.
+But some bigger balloons can reach over 30Km's height!

@@ -127,7 +127,7 @@ Input power consist of 2 wires.
 
 Its important to check what what max voltage your board can take before connecting any power source.
 
-Now for the connection, GND (-) is strait forward, connect it to a GND pad on the board.
+Now for the connection, GND (-) is straightforward, connect it to a GND pad on the board.
 
 For the Vin (+) connection you will need to locate the Vin or VBus pin on your board.
 There are people connection a close to 3.3V input voltage directly to the regulated 3.3V line on the board but I find that risky and would not recommend it.

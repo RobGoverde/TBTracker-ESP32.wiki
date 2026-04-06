@@ -11,6 +11,13 @@ So what is it we will connect?
 ## The Radio Module
 Lets start with the radio module, the voice of the tracker. This is the hardest part of the wiring but don't worry, you got this.
 
+### Power
+First of all, the radio module needs power to be able to work. For this 3.3V is used.
+Locate the 3.3V and GND pad on the back of the radio module and wire them to a 3.3V output, and GND pin on the ESP32 board.
+
+Do not switch there around, devices tend to get angry smoky when you do that.
+(Ask me how I now..)
+
 ### SPI
 SPI is the communication between the radio module and the ESP32.
 It sets the radio chip up for basic functions and uses it further on to control the radio module and get status updates.
@@ -63,3 +70,27 @@ That was the hardest part of the wiring.
 
 Time to move on.
 
+##GPS
+Time to wire the GPS module, luckily these are only 3 wires.
+*Voltage + (VCC)
+*Voltage - (COM)
+*Communication (TX)
+
+### Power
+Just like the radio module the GPS module needs power in order to work.
+Locate the GND and VCC pins on the GPS module and connect them to a GND and 3.3V pin on the ESP32 board.
+You can use the same pins as you did for the radio module if you prefer.
+Again, never switch these around.
+There are GPS module that will take up to 5V but I prefer to keep it at 3.3V. Only go up if you're experiencing stability problems and know what you're doing!
+
+### Communication
+
+Of course the GPS module will need to be able to tell the ESP32 where its at. That is done through a single [UART](http://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter) wire.
+This is very simple and can be very complicated at the same time.
+RX goes to TX, or sometimes not...
+
+But if you adhere to the pin defined in the preset line 24 you should be good.
+
+There is a very nice GPS check in TBTracker-ESP32 that checks this communication on startup in the serial monitor.
+If there is no data during that check, there is something wrong.
+But more on that in the troubleshooting section later on.

@@ -1,4 +1,4 @@
-# Arduino IDE:
+# Arduino IDE
 
 In order to install, or flash, the TBTRacker-ESP32 firmware to the ESP32 module we need Arduino IDE.
 There are other ways to do so, but here we're going to focus on Arduino IDE.
@@ -10,7 +10,7 @@ You can find the instructions how to do so [here](https://docs.espressif.com/pro
 
 If all went well, or you already had Arduino IDE ready for ESP32 we can now move on to downloading TBTracker-ESP32.
 
-# Downloading TBTRacker-ESP32:
+# Downloading TBTRacker-ESP32
 Now we will visit the TBTracker-ESP32 github page to download the latest firmware version of TBTracker-ESP32 by Roel Kroes:
 https://github.com/RoelKroes/TBTracker-ESP32
 

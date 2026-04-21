@@ -35,4 +35,5 @@ Here we setup the voltage divider. (More info to come.)
 ## BME280 sensor setup
 Here we setup the BME280 sensor. (More info to come.)
 
-
+## Calibrate
+This is a special section to enter calibration mode. This will output a continuous signal that can be used together with frequency offset to compensate for radio inaccuracy. 

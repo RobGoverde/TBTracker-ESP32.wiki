@@ -71,7 +71,7 @@ You will find these on the back of you radio module, wire them to the defined pi
 ### Antenna
 What is a radio without an antenna?
 
-For this you can simply use a piece of wire of 142mm that you solder to the "ant" pad of the radio module.
+For this you can simply use a piece of wire of 170mm that you solder to the "ant" pad of the radio module.
 
 I strongly suggest to add a drop of hot glue to this connection to prevent the pad from ripping off.
 

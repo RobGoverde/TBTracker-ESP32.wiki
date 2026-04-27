@@ -32,7 +32,7 @@ When you're just using wires you can rout it yourself most of the time.
 Some radio modules use a TCXO (Temperature Controlled (X)Crystal Oscillator) like the SX1262.
 These have a much cleaner output and a very stable output frequency even with big temperature shifts. But ...there is always a but... they are more expensive.
 
-These radio modules will need an antenna of around 142mm for the 70cm band, more on this in the "wiring" section.
+These radio modules will need an antenna of around 170mm for the 70cm band, more on this in the "wiring" section.
 
 Below you see an example of some radio modules.
 
